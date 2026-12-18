@@ -1,0 +1,17 @@
+{
+  "name": "gro-quiz-calculator-lead-magnet",
+  "displayName": "Interactive ROI Calculators and Diagnostic Quizzes as Lead Magnets (Công cụ tính ROI và Quiz chẩn đoán tương tác thu hút Lead chất lượng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-quiz-calculator-lead-magnet",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Interactive ROI Calculators and Diagnostic Quizzes as Lead Magnets | Công cụ tính ROI và Quiz chẩn đoán tương tác thu hút Lead chất lượng - Xây dựng công cụ tính ROI và bài trắc nghiệm",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-quiz-calculator-lead-magnet (Công cụ tính ROI và Quiz chẩn đoán tương tác thu hút Lead chất lượng) to my current task",
+    "Validate inputs and checklist for gro-quiz-calculator-lead-magnet"
+  ]
+}
